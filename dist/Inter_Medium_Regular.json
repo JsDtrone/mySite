@@ -1,0 +1,61 @@
+{
+  "glyphs": {
+    "3": {
+      "ha": 794,
+      "x_min": -36,
+      "x_max": 814,
+      "o": "m 796 878 l 476 561 q 656 481 593 546 q 718 314 718 417 q 667 146 718 219 q 521 31 615 72 q 304 -11 426 -11 q 105 22 194 -11 q -36 111 15 54 l 36 218 q 151 142 78 171 q 313 113 224 113 q 509 165 439 113 q 579 307 579 217 q 365 454 579 454 l 292 454 l 311 551 l 613 851 l 147 851 l 172 972 l 814 972 l 796 878 z "
+    },
+    "b": {
+      "ha": 947,
+      "x_min": 54,
+      "x_max": 894,
+      "o": "m 569 743 q 738 705 664 743 q 853 595 811 667 q 894 426 894 524 q 840 203 894 301 q 691 48 786 104 q 478 -8 596 -8 q 312 28 381 -8 q 208 133 243 64 l 181 0 l 54 0 l 260 1031 l 393 1031 l 317 651 q 569 743 419 743 m 472 108 q 619 148 554 108 q 722 258 685 188 q 760 419 760 329 q 703 572 760 518 q 540 626 646 626 q 392 587 458 626 q 290 476 326 547 q 253 315 253 406 q 310 163 253 218 q 472 108 368 108 z "
+    },
+    "d": {
+      "ha": 947,
+      "x_min": 53,
+      "x_max": 953,
+      "o": "m 953 1031 l 747 0 l 619 0 l 638 90 q 522 17 588 43 q 378 -8 456 -8 q 210 30 283 -8 q 94 140 136 68 q 53 310 53 213 q 107 533 53 435 q 256 688 161 632 q 469 743 351 743 q 633 709 564 743 q 736 610 701 675 l 819 1031 l 953 1031 m 407 108 q 555 148 489 108 q 658 258 621 188 q 694 419 694 329 q 638 572 694 518 q 475 626 581 626 q 328 587 393 626 q 225 476 263 547 q 188 315 188 406 q 245 163 188 218 q 407 108 303 108 z "
+    },
+    "e": {
+      "ha": 849,
+      "x_min": 53,
+      "x_max": 797,
+      "o": "m 183 326 l 183 318 q 242 162 183 215 q 417 108 300 108 q 544 131 485 108 q 644 193 604 154 l 701 97 q 569 19 647 47 q 406 -8 492 -8 q 218 31 297 -8 q 96 142 139 69 q 53 311 53 214 q 106 533 53 435 q 255 688 160 632 q 468 743 350 743 q 708 658 618 743 q 797 425 797 572 q 788 326 797 381 l 183 326 m 463 632 q 293 576 364 632 q 197 424 222 521 l 672 424 q 620 577 678 522 q 463 632 563 632 z "
+    },
+    "w": {
+      "ha": 1251,
+      "x_min": 78,
+      "x_max": 1321,
+      "o": "m 1321 736 l 908 0 l 778 0 l 665 557 l 346 0 l 218 0 l 78 736 l 199 736 l 307 153 l 640 736 l 754 736 l 865 153 l 1194 736 l 1321 736 z "
+    }
+  },
+  "familyName": "Montserrat Medium",
+  "ascender": 1344,
+  "descender": -349,
+  "underlinePosition": -174,
+  "underlineThickness": 69,
+  "boundingBox": { "yMin": -365, "xMin": -1129, "yMax": 1463, "xMax": 2258 },
+  "resolution": 1000,
+  "original_font_information": {
+    "format": 0,
+    "copyright": "Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)",
+    "fontFamily": "Montserrat Medium",
+    "fontSubfamily": "Italic",
+    "uniqueID": "7.200;ULA ;Montserrat-MediumItalic",
+    "fullName": "Montserrat Medium Italic",
+    "version": "Version 7.200",
+    "postScriptName": "Montserrat-MediumItalic",
+    "manufacturer": "Julieta Ulanovsky",
+    "designer": "Julieta Ulanovsky",
+    "manufacturerURL": "http://www.zkysky.com.ar/",
+    "designerURL": "http://www.zkysky.com.ar/",
+    "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+    "licenceURL": "http://scripts.sil.org/OFL",
+    "preferredFamily": "Montserrat",
+    "preferredSubfamily": "Medium Italic"
+  },
+  "cssFontWeight": "normal",
+  "cssFontStyle": "italic"
+}

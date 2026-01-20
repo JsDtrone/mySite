@@ -1,0 +1,49 @@
+.redToOPurple {
+  background-image: linear-gradient(90deg, #c81d77, #6710c2);
+}
+.pinkToPurple {
+  background-image: linear-gradient(90deg, #c621e5, #3434ff);
+}
+.pinkToOrange {
+  background-image: linear-gradient(90deg, #f035bb, #e87c5f);
+}
+.purpleToBlue {
+  background-image: linear-gradient(90deg, #8711c1, #2472fc);
+}
+.skyblueToPurple {
+  background-image: linear-gradient(90deg, #8711c1, #2472fc);
+}
+
+.pinkToOrange-me {
+  background-image: linear-gradient(90deg, #f035bb, #e87c5f);
+}
+body {
+  background-color: #ffffff;
+}
+
+.text-indigo-600-me {
+  --tw-text-opacity: 1;
+  color: rgb(79 70 229 / var(--tw-text-opacity));
+}
+.text-gray-600-me {
+  --tw-text-opacity: 1;
+  color: rgb(75 85 99 / var(--tw-text-opacity));
+}
+.ring-gray-200-me {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(229 231 235 / var(--tw-ring-opacity));
+}
+.bg-gray-50-me {
+  --tw-bg-opacity: 1;
+  background-color: rgb(249 250 251 / var(--tw-bg-opacity));
+}
+.text-gray-900-me {
+  --tw-text-opacity: 1;
+  color: rgb(17 24 39 / var(--tw-text-opacity));
+}
+.color-link {
+  color: #646cff;
+}
+.text-slate-100 {
+  color: rgb(15, 15, 15);
+}

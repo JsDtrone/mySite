@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Allow: /portfolio
+Allow: /process
+Sitemap: https://3dweb-studio.ru/sitemap.xml
